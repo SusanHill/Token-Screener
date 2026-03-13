@@ -41,9 +41,9 @@ This repository is prepared for Netlify deployment with [`netlify.toml`](./netli
 
 Settings:
 
-- Build command: `npm run build`
-- Publish directory: `.next`
 - Node version: `22`
+
+For Git-based Netlify deploys, prefer automatic Next.js framework detection instead of forcing build and publish values in the repository config.
 
 Deployment flow:
 
